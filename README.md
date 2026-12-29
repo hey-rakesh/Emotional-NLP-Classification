@@ -1,4 +1,11 @@
 # 🧠 Emotional NLP – Emotion Classification System
+🚀 Live Demo
+
+Try EmotionAI here:
+
+🌐 "Emotion Detection AI – Live Application" (https://emotional-nlp-classification.onrender.com/)
+
+Explore the application, enter text, and get AI-powered emotion predictions with probability estimates.
 
 ## Overview
 
