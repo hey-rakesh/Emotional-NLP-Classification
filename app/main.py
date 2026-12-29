@@ -40,12 +40,11 @@ reverse_mapping = {
 
 
 
+from fastapi.responses import FileResponse
+
 @app.get("/")
 def home():
-    return {
-        "message": "Welcome to Emotion Detection API",
-        "status": "API is running"
-    }
+    return FileResponse(STATIC_DIR / "index.html")
 
 @app.get("/health")
 def health():
