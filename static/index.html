@@ -1,76 +1,64 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-        content="Emotion Detection AI - An NLP-powered application that analyzes text and detects emotions using machine learning.">
+    <meta name="description" content="AI-powered Emotion Detection using NLP and Machine Learning.">
+    <meta name="theme-color" content="#080d1c">
 
-    <title>Emotion Detection AI | Understand Your Emotions</title>
+    <title>EmotionAI | Emotion Detection</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="style.css">
+    <!-- IMPORTANT: CSS path for FastAPI -->
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 
 <body>
 
-    <!-- Background Decoration -->
-    <div class="background-glow glow-one" aria-hidden="true"></div>
-    <div class="background-glow glow-two" aria-hidden="true"></div>
-
-    <!-- Navigation -->
+    <!-- NAVBAR -->
     <header class="navbar">
+        <div class="container nav-container">
 
-        <nav class="nav-container" aria-label="Main navigation">
-
-            <a href="#home" class="logo" aria-label="Emotion Detection AI home">
-                <div class="logo-icon">
-                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
-                </div>
-
-                <span>Emotion<span class="logo-highlight">AI</span></span>
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-brain"></i>
+                <span>Emotion<span class="gradient-text">AI</span></span>
             </a>
 
-            <div class="nav-links">
+            <nav class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#analyzer">Analyzer</a>
                 <a href="#about">About</a>
-            </div>
+            </nav>
 
             <a href="#analyzer" class="nav-button">
-                Try AI <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                Try AI <i class="fa-solid fa-arrow-right"></i>
             </a>
 
-        </nav>
-
+        </div>
     </header>
 
 
+    <!-- HERO SECTION -->
     <main>
 
-        <!-- Hero Section -->
-        <section class="hero-section" id="home">
+    <section class="hero" id="home">
+
+        <div class="container hero-container">
 
             <div class="hero-content">
 
-                <div class="hero-badge">
-                    <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
                     AI POWERED EMOTION ANALYSIS
                 </div>
 
@@ -80,388 +68,215 @@
                     with AI
                 </h1>
 
-                <p class="hero-description">
+                <p>
                     Discover the emotions hidden behind your words.
                     Our NLP-powered machine learning system analyzes
                     your text and identifies emotional patterns instantly.
                 </p>
 
-                <a href="#analyzer" class="hero-button">
+                <a href="#analyzer" class="primary-button">
                     Analyze Your Text
-                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <i class="fa-solid fa-arrow-right"></i>
                 </a>
 
                 <div class="hero-features">
 
-                    <div class="feature-item">
-                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
-                        <span>Instant Analysis</span>
+                    <div>
+                        <i class="fa-solid fa-bolt"></i>
+                        Instant Analysis
                     </div>
 
-                    <div class="feature-item">
-                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
-                        <span>Machine Learning</span>
+                    <div>
+                        <i class="fa-solid fa-robot"></i>
+                        Machine Learning
                     </div>
 
-                    <div class="feature-item">
-                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                        <span>Simple & Secure</span>
+                    <div>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Simple & Secure
                     </div>
 
                 </div>
 
             </div>
 
-            <div class="hero-visual" aria-hidden="true">
-
-                <div class="visual-card">
-
-                    <div class="visual-header">
-                        <span class="visual-dot"></span>
-                        <span class="visual-dot"></span>
-                        <span class="visual-dot"></span>
-                        <span class="visual-title">Emotion Analysis</span>
-                    </div>
-
-                    <div class="brain-illustration">
+            <div class="hero-visual">
+                <div class="brain-card">
+                    <div class="brain-icon">
                         <i class="fa-solid fa-brain"></i>
                     </div>
 
-                    <div class="visual-emotions">
-
-                        <div class="emotion-chip">
-                            <span>😊</span> Joy
-                        </div>
-
-                        <div class="emotion-chip">
-                            <span>❤️</span> Love
-                        </div>
-
-                        <div class="emotion-chip">
-                            <span>😢</span> Sadness
-                        </div>
-
-                        <div class="emotion-chip">
-                            <span>😠</span> Anger
-                        </div>
-
+                    <div class="floating-item item-one">
+                        <i class="fa-solid fa-face-smile"></i>
+                        Happiness
                     </div>
 
-                    <p class="visual-caption">
-                        Understanding emotions through language
-                    </p>
+                    <div class="floating-item item-two">
+                        <i class="fa-solid fa-heart"></i>
+                        Love
+                    </div>
 
+                    <div class="floating-item item-three">
+                        <i class="fa-solid fa-face-sad-tear"></i>
+                        Sadness
+                    </div>
                 </div>
-
             </div>
 
-        </section>
+        </div>
+
+    </section>
 
 
-        <!-- Analyzer Section -->
-        <section class="analyzer-section" id="analyzer">
+    <!-- ANALYZER SECTION -->
+    <section class="analyzer-section" id="analyzer">
+
+        <div class="container">
 
             <div class="section-heading">
 
-                <div class="section-badge">
-                    <i class="fa-solid fa-wand-magic-sparkles"
-                        aria-hidden="true"></i>
+                <span class="section-tag">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
                     AI TEXT ANALYZER
-                </div>
+                </span>
 
-                <h2>
-                    Analyze Your
-                    <span class="gradient-text">Emotions</span>
-                </h2>
+                <h2>Analyze Your <span class="gradient-text">Emotions</span></h2>
 
                 <p>
-                    Enter your thoughts, sentences or paragraphs
-                    and let our AI identify the emotions.
+                    Enter your thoughts, sentences or paragraphs and let
+                    our AI identify the emotions.
                 </p>
 
             </div>
 
 
-            <!-- Input Card -->
             <div class="analyzer-card">
 
-                <div class="card-header">
-
+                <div class="input-header">
                     <div>
-                        <h3>
-                            <i class="fa-solid fa-pen-to-square"
-                                aria-hidden="true"></i>
-                            Your Text
-                        </h3>
-
+                        <h3><i class="fa-solid fa-pen-to-square"></i> Your Text</h3>
                         <p>Write something you'd like to analyze.</p>
                     </div>
 
-                    <span class="input-status">
+                    <span class="ready-status">
                         <span class="status-dot"></span>
                         Ready to analyze
                     </span>
+                </div>
+
+
+                <textarea
+                    id="textInput"
+                    maxlength="5000"
+                    placeholder="Example: I feel really happy today because I achieved something important..."
+                    aria-label="Enter text for emotion analysis"
+                ></textarea>
+
+
+                <div class="input-footer">
+
+                    <span id="charCount">0 / 5000 characters</span>
+
+                    <button id="clearBtn" class="clear-button" type="button">
+                        <i class="fa-solid fa-trash"></i>
+                        Clear Text
+                    </button>
 
                 </div>
 
 
-                <div class="textarea-wrapper">
+                <div id="errorMessage" class="error-message" hidden>
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <span id="errorText">Something went wrong.</span>
+                </div>
 
-                    <label for="textInput" class="sr-only">
-                        Enter text for emotion analysis
-                    </label>
 
-                    <textarea
-                        id="textInput"
-                        placeholder="Example: Today was an amazing day! I achieved my goals and I feel extremely happy..."
-                        maxlength="5000"
-                        aria-describedby="charCount">
-                    </textarea>
+                <button id="predictBtn" class="analyze-button" type="button">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Analyze Emotion
+                </button>
 
-                    <div class="textarea-footer">
 
-                        <span class="character-counter" id="charCount">
-                            0 / 5000 characters
-                        </span>
+                <div id="loading" class="loading" hidden>
+                    <div class="spinner"></div>
+                    <p>AI is analyzing your emotions...</p>
+                </div>
 
-                        <button
-                            type="button"
-                            id="clearBtn"
-                            class="clear-button">
 
-                            <i class="fa-solid fa-eraser"
-                                aria-hidden="true"></i>
-                            Clear Text
+                <!-- RESULT SECTION -->
+                <div id="resultSection" class="result-section" hidden>
 
-                        </button>
+                    <div class="result-heading">
+                        <span class="section-tag">ANALYSIS COMPLETE</span>
+                        <h3>Your Emotion Analysis</h3>
+                    </div>
+
+
+                    <div class="result-highlight">
+
+                        <div class="emotion-icon">
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+
+                        <div>
+                            <p>Predicted Emotion</p>
+                            <h2 id="predictedEmotion">Happy</h2>
+                        </div>
 
                     </div>
 
-                </div>
+
+                    <div class="confidence-card">
+
+                        <div class="confidence-header">
+                            <span>Model Confidence</span>
+                            <strong id="confidence">0%</strong>
+                        </div>
+
+                        <div class="confidence-track">
+                            <div class="confidence-fill" id="confidenceFill"></div>
+                        </div>
+
+                    </div>
 
 
-                <!-- Error Message -->
-                <div
-                    id="errorMessage"
-                    class="error-message"
-                    role="alert"
-                    aria-live="assertive"
-                    hidden>
+                    <div class="probability-card">
 
-                    <i class="fa-solid fa-circle-exclamation"
-                        aria-hidden="true"></i>
+                        <h3>Emotion Probability Distribution</h3>
 
-                    <span id="errorText">
-                        Something went wrong.
-                    </span>
+                        <div id="probabilityChart"></div>
 
-                </div>
+                    </div>
 
-
-                <!-- Loading Indicator -->
-                <div
-                    id="loading"
-                    class="loading-container"
-                    role="status"
-                    aria-live="polite"
-                    hidden>
-
-                    <div class="loading-spinner"></div>
-
-                    <p>Analyzing your emotions...</p>
-
-                    <span>Our AI is processing your text.</span>
+                    <p class="disclaimer">
+                        Probability values are model estimates, not guarantees
+                        of emotional state or prediction accuracy.
+                    </p>
 
                 </div>
-
-
-                <!-- Analyze Button -->
-                <button
-                    type="button"
-                    id="predictBtn"
-                    class="predict-button">
-
-                    <i class="fa-solid fa-wand-magic-sparkles"
-                        aria-hidden="true"></i>
-
-                    Analyze Emotion
-
-                    <i class="fa-solid fa-arrow-right"
-                        aria-hidden="true"></i>
-
-                </button>
 
                 <p class="privacy-note">
-                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    <i class="fa-solid fa-shield-halved"></i>
                     Your text is processed by the connected AI API.
                 </p>
 
             </div>
 
-        </section>
+        </div>
+
+    </section>
 
 
-        <!-- Prediction Results -->
-        <section
-            id="resultSection"
-            class="result-section"
-            aria-labelledby="resultHeading"
-            aria-live="polite"
-            hidden>
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
 
-            <div class="section-heading">
-
-                <div class="section-badge">
-                    <i class="fa-solid fa-chart-pie"
-                        aria-hidden="true"></i>
-                    ANALYSIS COMPLETE
-                </div>
-
-                <h2 id="resultHeading">
-                    Your Emotion
-                    <span class="gradient-text">Results</span>
-                </h2>
-
-                <p>
-                    Here is what our machine learning model
-                    detected in your text.
-                </p>
-
-            </div>
-
-
-            <div class="results-grid">
-
-                <!-- Predicted Emotion -->
-                <article class="result-card main-result-card">
-
-                    <div class="result-card-header">
-
-                        <div class="result-icon">
-                            <i class="fa-solid fa-face-smile"
-                                aria-hidden="true"></i>
-                        </div>
-
-                        <span class="result-label">
-                            DETECTED EMOTION
-                        </span>
-
-                    </div>
-
-                    <div class="emotion-result">
-
-                        <h3 id="predictedEmotion">
-                            --
-                        </h3>
-
-                        <p>
-                            Your dominant detected emotion
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Confidence -->
-                <article class="result-card confidence-card">
-
-                    <div class="result-card-header">
-
-                        <div class="result-icon">
-                            <i class="fa-solid fa-bullseye"
-                                aria-hidden="true"></i>
-                        </div>
-
-                        <span class="result-label">
-                            MODEL CONFIDENCE
-                        </span>
-
-                    </div>
-
-                    <div class="confidence-result">
-
-                        <h3 id="confidence">
-                            0%
-                        </h3>
-
-                        <p>
-                            Predicted class probability
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            <!-- Probability Distribution -->
-            <article class="result-card probability-card">
-
-                <div class="probability-header">
-
-                    <div>
-
-                        <h3>
-                            <i class="fa-solid fa-chart-bar"
-                                aria-hidden="true"></i>
-                            Emotion Probability Distribution
-                        </h3>
-
-                        <p>
-                            Probability scores for each detected emotion.
-                        </p>
-
-                    </div>
-
-                    <span class="probability-tag">
-                        MODEL OUTPUT
-                    </span>
-
-                </div>
-
-
-                <div
-                    id="probabilityChart"
-                    class="probability-chart"
-                    aria-label="Emotion probability distribution">
-
-                    <!-- JavaScript will generate probability bars here -->
-
-                </div>
-
-            </article>
-
-
-            <div class="result-footer">
-
-                <i class="fa-solid fa-circle-info"
-                    aria-hidden="true"></i>
-
-                <p>
-                    Confidence represents the model's estimated
-                    probability, not a guarantee of correctness.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- About Section -->
-        <section class="about-section" id="about">
+        <div class="container">
 
             <div class="section-heading">
 
-                <div class="section-badge">
-                    ABOUT THE TECHNOLOGY
-                </div>
+                <span class="section-tag">ABOUT THE TECHNOLOGY</span>
 
-                <h2>
-                    Powered by
-                    <span class="gradient-text">Machine Learning</span>
-                </h2>
+                <h2>Powered by <span class="gradient-text">Machine Learning</span></h2>
 
                 <p>
                     Our application uses Natural Language Processing
@@ -471,123 +286,80 @@
             </div>
 
 
-            <div class="technology-grid">
+            <div class="about-grid">
 
-                <article class="technology-card">
-
-                    <div class="technology-icon">
-                        <i class="fa-solid fa-language"
-                            aria-hidden="true"></i>
-                    </div>
-
+                <div class="about-card">
+                    <i class="fa-solid fa-language"></i>
                     <h3>Natural Language Processing</h3>
-
                     <p>
                         Text is transformed into numerical features
                         using TF-IDF vectorization.
                     </p>
+                </div>
 
-                </article>
 
-
-                <article class="technology-card">
-
-                    <div class="technology-icon">
-                        <i class="fa-solid fa-brain"
-                            aria-hidden="true"></i>
-                    </div>
-
+                <div class="about-card">
+                    <i class="fa-solid fa-brain"></i>
                     <h3>Machine Learning</h3>
-
                     <p>
                         Logistic Regression classifies the text
                         into one of the trained emotion categories.
                     </p>
+                </div>
 
-                </article>
 
-
-                <article class="technology-card">
-
-                    <div class="technology-icon">
-                        <i class="fa-solid fa-chart-simple"
-                            aria-hidden="true"></i>
-                    </div>
-
+                <div class="about-card">
+                    <i class="fa-solid fa-chart-column"></i>
                     <h3>Probability Analysis</h3>
-
                     <p>
                         The model provides probability estimates
                         for each emotion category.
                     </p>
-
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="footer-container">
-
-            <a href="#home" class="logo footer-logo">
-
-                <div class="logo-icon">
-                    <i class="fa-solid fa-brain"
-                        aria-hidden="true"></i>
                 </div>
-
-                <span>Emotion<span class="logo-highlight">AI</span></span>
-
-            </a>
-
-
-            <p class="footer-description">
-                An NLP and Machine Learning based Emotion Detection
-                application.
-            </p>
-
-
-            <div class="footer-technologies">
-
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>JavaScript</span>
-                <span>FastAPI</span>
-                <span>Python</span>
-                <span>Scikit-learn</span>
-
-            </div>
-
-
-            <div class="footer-bottom">
-
-                <p>
-                    © 2026 Emotion Detection AI.
-                    Built with Machine Learning.
-                </p>
-
-                <a href="#home" aria-label="Back to top">
-                    Back to top
-                    <i class="fa-solid fa-arrow-up"
-                        aria-hidden="true"></i>
-                </a>
 
             </div>
 
         </div>
 
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div>
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Emotion<span class="gradient-text">AI</span></span>
+                </a>
+
+                <p>
+                    An NLP and Machine Learning based
+                    Emotion Detection application.
+                </p>
+            </div>
+
+            <div class="tech-stack">
+                HTML5 &nbsp; CSS3 &nbsp; JavaScript &nbsp;
+                FastAPI &nbsp; Python &nbsp; Scikit-learn
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Emotion Detection AI. Built with Machine Learning.
+        </div>
+
     </footer>
 
 
-    <!-- External JavaScript -->
-    <script src="script.js" defer></script>
+    <!-- JavaScript -->
+    <script src="/static/script.js" defer></script>
 
 </body>
-
 </html>
+```
