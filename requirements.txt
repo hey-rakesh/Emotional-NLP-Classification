@@ -1,0 +1,15 @@
+
+numpy
+pandas
+scikit-learn
+nltk
+datasets
+joblib
+scipy
+matplotlib
+seaborn
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests
