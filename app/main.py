@@ -38,7 +38,17 @@ reverse_mapping = {
     for key, value in emotion_mapping.items()
 }
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+STATIC_DIR = BASE_DIR / "static"
 
+print("STATIC DIRECTORY:", STATIC_DIR)
+print("CSS EXISTS:", (STATIC_DIR / "style.css").exists())
+
+app.mount(
+    "/static",
+    StaticFiles(directory=str(STATIC_DIR)),
+    name="static"
+)
 
 from fastapi.responses import FileResponse
 
