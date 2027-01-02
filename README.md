@@ -13,7 +13,7 @@ Emotional NLP is a Natural Language Processing (NLP) project that classifies hum
 
 The system uses TF-IDF for text feature extraction and Logistic Regression for emotion classification.
 
-It identifies six different emotion categories:
+It identifies six different emotions categories:
 
 - Sadness
 - Anger
